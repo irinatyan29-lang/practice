@@ -1,0 +1,16 @@
+[project]
+name = "practice"
+version = "0.1"
+description = ""
+authors = [
+    {name = "Tyan Irina",email = "ityan898@gmail.com"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pre-commit (>=4.7.0,<5.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
